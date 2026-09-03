@@ -16,4 +16,3 @@ else
     bind '"\C-x\C-e": edit-and-execute-command'
 fi
 
-[ -f ~/.fzf.bash ] && source ~/.fzf.bash

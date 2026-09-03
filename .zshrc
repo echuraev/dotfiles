@@ -123,4 +123,3 @@ unset _zcompdump
 compdef _cp cpv
 
 
-[ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
