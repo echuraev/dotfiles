@@ -11,6 +11,7 @@
 /.tmux/resurrect
 .zsh/completion
 .lbdb/*
+.vim/.*
 
 # Except the following files
 !.gitconfig
