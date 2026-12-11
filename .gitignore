@@ -30,6 +30,7 @@
 !.config/kitty/
 !.config/kitty/kitty.conf
 !.config/nvim/
+!.config/rio/
 !.config/vifm/
 !.config/gdb/
 !.vimrc

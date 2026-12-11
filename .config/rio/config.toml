@@ -1,0 +1,7 @@
+# See the full configuration reference: https://rioterm.com/docs/config
+
+[font]
+# Font family
+normal = { family = "LiterationMono Nerd Font Mono" }
+size = 14.0
+
